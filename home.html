@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevnovaSoft – প্রিমিয়াম সফটওয়্যার এজেন্সি</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Nunito:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                container: { center: true, padding: '1rem' },
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            200: '#c7d2fe',
+                            300: '#a5b4fc',
+                            400: '#818cf8',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            800: '#3730a3',
+                            900: '#312e81'
+                        }
+                    },
+                    boxShadow: {
+                        soft: '0 10px 30px -10px rgba(99,102,241,.35)',
+                        card: '0 12px 36px -12px rgba(0,0,0,.18)'
+                    },
+                    keyframes: {
+                        fade: { '0%': { opacity: .0, transform: 'translateY(8px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+                        float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } }
+                    },
+                    animation: {
+                        fade: 'fade .6s ease-out both',
+                        float: 'float 5s ease-in-out infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        html {
+            scroll-padding-top: 84px;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800 dark:bg-gray-950 dark:text-gray-100 antialiased">
+    <!-- Top Bar -->
+    <div class="hidden lg:block bg-brand-900 text-white text-sm">
+        <div class="container py-2 flex items-center gap-6 justify-between">
+            <p class="opacity-90"><i class="ri-flashlight-fill mr-1"></i> এই সপ্তাহে ৩০ মিনিটের ফ্রি স্ট্র্যাটেজি কল</p>
+            <div class="flex items-center gap-6">
+                <a href="mailto:hello@DevnovaSoft.agency" class="hover:underline flex items-center gap-2"><i
+                        class="ri-mail-line"></i> hello@DevnovaSoft.agency</a>
+                <a href="tel:+8801234567890" class="hover:underline flex items-center gap-2"><i
+                        class="ri-phone-line"></i> +880 1234‑567890</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header
+        class="sticky top-0 z-50 border-b border-gray-100/80 bg-white/80 backdrop-blur dark:bg-gray-900/70 dark:border-gray-800">
+        <div id="mobileNav" class="container flex items-center gap-4 py-3">
+            <a href="#" class="flex items-center gap-2 font-semibold text-xl">
+                <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white"><i
+                        class="ri-code-box-line"></i></span>
+                <span>DevnovaSoft</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 ml-6 text-sm">
+                <a class="hover:text-brand-600" href="#services">সার্ভিস</a>
+                <a class="hover:text-brand-600" href="#about">আমাদের সম্পর্কে</a>
+                <a class="hover:text-brand-600" href="#features">ফিচার</a>
+                <a class="hover:text-brand-600" href="#portfolio">পোর্টফোলিও</a>
+                <a class="hover:text-brand-600" href="#process">প্রক্রিয়া</a>
+                <a class="hover:text-brand-600" href="#pricing">মূল্য</a>
+                <a class="hover:text-brand-600" href="#faq">প্রশ্নোত্তর</a>
+                <a class="hover:text-brand-600" href="#contact">যোগাযোগ</a>
+            </nav>
+
+            <div class="ml-auto flex items-center gap-2">
+                <button id="themeToggle"
+                    class="h-10 w-10 flex justify-center items-center rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800"
+                    aria-label="থিম পরিবর্তন করুন"><i id="themeIcon" class="ri-moon-line text-xl"></i></button>
+                <a href="https://wa.me/01311890283?text=হ্যালো,%20আমি%20আপনার%20সার্ভিস%20নিয়ে%20আগ্রহী।"
+                    target="_blank"
+                    class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-700 shadow-md">
+                    <i class="ri-whatsapp-line"></i> ইনবক্সে করুন
+                </a>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+        <div
+            class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50 via-white to-white dark:from-gray-900 dark:via-gray-900 dark:to-gray-900">
+        </div>
+        <div class="container flex flex-col items-center justify-center text-center py-10 md:py-16 gap-2">
+            <span
+                class="inline-flex items-center gap-2 rounded-full bg-brand-100 text-brand-800 px-3 py-1 text-xs font-medium">
+                <i class="ri-sparkling-2-line"></i> ISO-মানের • ১০০+ ক্লায়েন্ট
+            </span>
+            <h1 class="mt-2 text-4xl md:text-6xl font-extrabold leading-tight md:leading-relaxed">
+                আমরা তৈরি করি <span class="text-brand-600">বিশ্বাসযোগ্য</span> সফটওয়্যার যা আপনার ব্যবসা বাড়ায়।
+            </h1>
+            <p class="mt-2 text-gray-600 dark:text-gray-300 max-w-prose">
+                আইডিয়া থেকে লঞ্চ পর্যন্ত, আমাদের সিনিয়র দল দ্রুত, নিরাপদ এবং ব্যবহার উপযোগী ওয়েব, মোবাইল এবং ক্লাউড
+                সমাধান সরবরাহ করে।
+            </p>
+            <div class="mt-4 flex flex-wrap justify-center gap-3">
+                <a href="#contact"
+                    class="flex-1 sm:flex-auto md:flex-none max-w-xs min-w-[180px] inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-white hover:bg-brand-700 shadow-soft justify-center">
+                    <i class="ri-rocket-2-line"></i> প্রজেক্ট শুরু করুন
+                </a>
+
+                <a href="#portfolio"
+                    class="flex-1 sm:flex-auto md:flex-none max-w-xs min-w-[180px] inline-flex items-center gap-2 rounded-xl border border-gray-300 px-6 py-3 text-gray-800 hover:bg-gray-50 dark:text-gray-100 dark:border-gray-700 dark:hover:bg-gray-800 justify-center">
+                    <i class="ri-image-line"></i> আমাদের কাজ দেখুন
+                </a>
+
+                <a href="https://wa.me/880123456789?text=হ্যালো,%20আমি%20DevnovaSoft-এর%20সফটওয়্যার%20সার্ভিস%20নিয়ে%20অর্ডার%20দিতে%20চাই।%20দয়া%20করে%20আমাকে%20আপনার%20সার্ভিস%20এবং%20মূল্য%20সম্পর্কে%20তথ্য%20দিয়ে%20সাহায্য%20করুন।"
+                    target="_blank"
+                    class="flex-1 sm:flex-auto md:flex-none max-w-xs min-w-[180px] inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-green-400 to-green-600 px-6 py-3 text-white font-medium shadow-md hover:from-green-500 hover:to-green-700 transition-all justify-center">
+                    <i class="ri-whatsapp-line"></i> অর্ডার করুন
+                </a>
+            </div>
+            <div class="mt-6 flex flex-wrap sm:flex-row items-center gap-6 text-sm text-gray-600 dark:text-gray-300">
+                <div class="flex items-center gap-2">
+                    <i class="ri-award-line text-brand-600"></i> শীর্ষ-মানের এজেন্সি
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="ri-timer-flash-line text-brand-600"></i> সময়মতো ডেলিভারি
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="ri-shield-check-line text-brand-600"></i> নিরাপত্তা সর্বাগ্রে
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Services -->
+    <section id="services" class="py-14">
+        <div class="container">
+            <div class="flex items-end justify-between mb-6">
+                <h2 class="text-2xl md:text-3xl font-bold">Services</h2>
+                <a class="text-sm text-brand-700 hover:underline" href="#contact">Need something custom?</a>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card -->
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-window-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Web App Development</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">React, Next.js, Laravel—blazing‑fast,
+                        SEO‑friendly apps.</p>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-smartphone-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Mobile Apps</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Flutter & React Native with native‑like
+                        performance.</p>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-cloud-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Cloud & DevOps</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">AWS/GCP, CI/CD, Docker, Kubernetes—secure &
+                        scalable.</p>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-lock-2-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Security & Compliance</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">OWASP, audits, SOC2 guidance, SSO & access
+                        controls.</p>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-line-chart-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Data & Analytics</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">ETL pipelines, dashboards, ML integration.</p>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 p-6 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <i class="ri-customer-service-2-line text-3xl text-brand-600"></i>
+                    <h3 class="mt-3 font-semibold text-lg">Dedicated Teams</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Augment your team with senior engineers & PMs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Features -->
+    <section id="about" class="py-16 bg-gray-50 dark:bg-gray-900/40">
+        <div class="container grid lg:grid-cols-2 gap-10 items-center">
+            <div>
+                <img src="p.png" alt="About" class="w-full max-w-md mx-auto">
+            </div>
+            <div>
+                <h2 class="text-2xl md:text-3xl font-bold">Why clients choose DevnovaSoft</h2>
+                <p class="mt-3 text-gray-600 dark:text-gray-300">A partner that understands product, not just code. We
+                    collaborate closely and deliver measurable outcomes.</p>
+                <ul class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    <li class="flex items-start gap-2"><i
+                            class="ri-checkbox-circle-line text-brand-600 mt-0.5"></i><span>Product‑first mindset</span>
+                    </li>
+                    <li class="flex items-start gap-2"><i
+                            class="ri-checkbox-circle-line text-brand-600 mt-0.5"></i><span>Senior‑led squads</span>
+                    </li>
+                    <li class="flex items-start gap-2"><i
+                            class="ri-checkbox-circle-line text-brand-600 mt-0.5"></i><span>Transparent sprints</span>
+                    </li>
+                    <li class="flex items-start gap-2"><i
+                            class="ri-checkbox-circle-line text-brand-600 mt-0.5"></i><span>Security by design</span>
+                    </li>
+                </ul>
+                <div class="mt-6 grid grid-cols-3 gap-4">
+                    <div
+                        class="rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4 text-center">
+                        <div class="text-2xl font-extrabold">120+</div>
+                        <div class="text-xs text-gray-500">Projects</div>
+                    </div>
+                    <div
+                        class="rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4 text-center">
+                        <div class="text-2xl font-extrabold">40%</div>
+                        <div class="text-xs text-gray-500">Faster launches</div>
+                    </div>
+                    <div
+                        class="rounded-2xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 p-4 text-center">
+                        <div class="text-2xl font-extrabold">98%</div>
+                        <div class="text-xs text-gray-500">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature List -->
+    <section id="features" class="py-14">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">Built‑in best practices</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-rocket-2-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">Performance</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Lighthouse‑friendly, Core Web Vitals optimized.
+                    </p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-seo-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">SEO</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Meta, sitemaps, structured data as standard.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-shield-star-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">Quality</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Automated testing and code reviews.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-global-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">Global</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">i18n, a11y, multi‑region deployments.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-tools-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">Maintainable</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Clean architecture & documentation.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900"><i
+                        class="ri-pie-chart-2-line text-2xl text-brand-600"></i>
+                    <h3 class="font-semibold mt-2">Analytics</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Privacy‑safe tracking & reporting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-16 bg-gray-50 dark:bg-gray-900/40">
+        <div class="container">
+            <div class="flex items-end justify-between mb-6">
+                <h2 class="text-2xl md:text-3xl font-bold">Selected Work</h2>
+                <a class="text-sm text-brand-700 hover:underline" href="#">View all</a>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project card -->
+                <a href="#"
+                    class="group rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img class="w-full h-full object-cover transition duration-300 group-hover:scale-105"
+                            src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1400&auto=format&fit=crop"
+                            alt="Project" />
+                        <span
+                            class="absolute left-3 top-3 text-xs bg-white/90 dark:bg-gray-900/80 backdrop-blur rounded-full px-2 py-1">SaaS</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Analytics Dashboard</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Next.js + Tailwind + Supabase</p>
+                    </div>
+                </a>
+                <a href="#"
+                    class="group rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img class="w-full h-full object-cover transition duration-300 group-hover:scale-105"
+                            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1400&auto=format&fit=crop"
+                            alt="Project" />
+                        <span
+                            class="absolute left-3 top-3 text-xs bg-white/90 dark:bg-gray-900/80 backdrop-blur rounded-full px-2 py-1">FinTech</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Payments Platform</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Laravel + Vue + Stripe</p>
+                    </div>
+                </a>
+                <a href="#"
+                    class="group rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 hover:shadow-card transition">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img class="w-full h-full object-cover transition duration-300 group-hover:scale-105"
+                            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1400&auto=format&fit=crop"
+                            alt="Project" />
+                        <span
+                            class="absolute left-3 top-3 text-xs bg-white/90 dark:bg-gray-900/80 backdrop-blur rounded-full px-2 py-1">eCommerce</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Headless Storefront</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-300">Nuxt + Shopify + Cloudflare</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-14">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">How we work</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
+                    <div class="h-10 w-10 grid place-items-center rounded-xl bg-brand-100 text-brand-700"><i
+                            class="ri-compass-3-line"></i></div>
+                    <h3 class="mt-3 font-semibold">1. Discover</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Workshops to define goals & scope.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
+                    <div class="h-10 w-10 grid place-items-center rounded-xl bg-brand-100 text-brand-700"><i
+                            class="ri-pencil-ruler-2-line"></i></div>
+                    <h3 class="mt-3 font-semibold">2. Design</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">UX flows, UI kit, prototypes.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
+                    <div class="h-10 w-10 grid place-items-center rounded-xl bg-brand-100 text-brand-700"><i
+                            class="ri-braces-line"></i></div>
+                    <h3 class="mt-3 font-semibold">3. Build</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Agile sprints with demos & QA.</p>
+                </div>
+                <div class="rounded-2xl p-6 border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900">
+                    <div class="h-10 w-10 grid place-items-center rounded-xl bg-brand-100 text-brand-700"><i
+                            class="ri-rocket-line"></i></div>
+                    <h3 class="mt-3 font-semibold">4. Launch</h3>
+                    <p class="text-sm text-gray-600 dark:text-gray-300">Monitoring, analytics, handover.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-16 bg-gray-50 dark:bg-gray-900/40">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">Meet the team</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Member -->
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 text-center">
+                    <img class="h-28 w-28 rounded-full mx-auto object-cover"
+                        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop"
+                        alt="Member" />
+                    <h3 class="mt-3 font-semibold">Anika Rahman</h3>
+                    <p class="text-xs text-gray-500">Principal Engineer</p>
+                    <div class="mt-2 flex justify-center gap-3 text-lg text-gray-500">
+                        <a href="#" class="hover:text-brand-600"><i class="ri-linkedin-line"></i></a>
+                        <a href="#" class="hover:text-brand-600"><i class="ri-github-line"></i></a>
+                    </div>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 text-center">
+                    <img class="h-28 w-28 rounded-full mx-auto object-cover"
+                        src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=400&auto=format&fit=crop"
+                        alt="Member" />
+                    <h3 class="mt-3 font-semibold">Mahin Islam</h3>
+                    <p class="text-xs text-gray-500">Design Lead</p>
+                    <div class="mt-2 flex justify-center gap-3 text-lg text-gray-500">
+                        <a href="#" class="hover:text-brand-600"><i class="ri-linkedin-line"></i></a>
+                        <a href="#" class="hover:text-brand-600"><i class="ri-dribbble-line"></i></a>
+                    </div>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 text-center">
+                    <img class="h-28 w-28 rounded-full mx-auto object-cover"
+                        src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=400&auto=format&fit=crop"
+                        alt="Member" />
+                    <h3 class="mt-3 font-semibold">Sadia Khatun</h3>
+                    <p class="text-xs text-gray-500">Project Manager</p>
+                    <div class="mt-2 flex justify-center gap-3 text-lg text-gray-500">
+                        <a href="#" class="hover:text-brand-600"><i class="ri-linkedin-line"></i></a>
+                        <a href="#" class="hover:text-brand-600"><i class="ri-twitter-line"></i></a>
+                    </div>
+                </div>
+                <div
+                    class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-5 text-center">
+                    <img class="h-28 w-28 rounded-full mx-auto object-cover"
+                        src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?q=80&w=400&auto=format&fit=crop"
+                        alt="Member" />
+                    <h3 class="mt-3 font-semibold">Nayeem Khan</h3>
+                    <p class="text-xs text-gray-500">DevOps Engineer</p>
+                    <div class="mt-2 flex justify-center gap-3 text-lg text-gray-500">
+                        <a href="#" class="hover:text-brand-600"><i class="ri-linkedin-line"></i></a>
+                        <a href="#" class="hover:text-brand-600"><i class="ri-github-line"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-16">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">Flexible pricing</h2>
+            <div class="grid lg:grid-cols-3 gap-6">
+                <div class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+                    <h3 class="font-semibold">Starter</h3>
+                    <p class="text-3xl font-extrabold mt-2">$2,499</p>
+                    <p class="text-xs text-gray-500">One‑off MVP / website</p>
+                    <ul class="mt-4 space-y-2 text-sm">
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> 2 weeks sprint</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> 1 platform</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> Basic QA</li>
+                    </ul>
+                    <a href="#contact"
+                        class="mt-5 inline-flex items-center justify-center w-full gap-2 rounded-xl border border-gray-300 px-4 py-2 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800"><i
+                            class="ri-shopping-cart-2-line"></i> Choose plan</a>
+                </div>
+                <div class="rounded-2xl border-2 border-brand-600 bg-white dark:bg-gray-900 p-6 shadow-soft relative">
+                    <span
+                        class="absolute -top-3 right-6 text-xs bg-brand-600 text-white rounded-full px-2 py-1">Popular</span>
+                    <h3 class="font-semibold">Growth</h3>
+                    <p class="text-3xl font-extrabold mt-2">$4,999</p>
+                    <p class="text-xs text-gray-500">Ideal for funded startups</p>
+                    <ul class="mt-4 space-y-2 text-sm">
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> 4 weeks, 2 sprints</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> Web + Mobile</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> Advanced QA & CI</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> 1 month support</li>
+                    </ul>
+                    <a href="#contact"
+                        class="mt-5 inline-flex items-center justify-center w-full gap-2 rounded-xl bg-brand-600 px-4 py-2 text-white hover:bg-brand-700"><i
+                            class="ri-rocket-line"></i> Choose plan</a>
+                </div>
+                <div class="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+                    <h3 class="font-semibold">Enterprise</h3>
+                    <p class="text-3xl font-extrabold mt-2">Custom</p>
+                    <p class="text-xs text-gray-500">Security, SLA, dedicated squad</p>
+                    <ul class="mt-4 space-y-2 text-sm">
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> Solution architecture</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> Multi‑region cloud</li>
+                        <li><i class="ri-checkbox-circle-line text-brand-600"></i> 24/7 support</li>
+                    </ul>
+                    <a href="#contact"
+                        class="mt-5 inline-flex items-center justify-center w-full gap-2 rounded-xl border border-gray-300 px-4 py-2 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800"><i
+                            class="ri-building-4-line"></i> Talk to sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (scroll) -->
+    <section id="testimonials" class="py-16 bg-gray-50 dark:bg-gray-900/40">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">What clients say</h2>
+            <div class="flex gap-4 overflow-x-auto no-scrollbar pb-2">
+                <div
+                    class="min-w-[320px] rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+                    <div class="flex items-center gap-3">
+                        <span class="h-10 w-10 grid place-items-center rounded-full bg-brand-100 text-brand-700"><i
+                                class="ri-user-smile-line"></i></span>
+                        <div>
+                            <p class="font-semibold">Ayesha S.</p>
+                            <div class="text-amber-400 text-sm"><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i></div>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">“They shipped our MVP in 4 weeks and it felt
+                        enterprise‑grade. Communication was A+.”</p>
+                </div>
+                <div
+                    class="min-w-[320px] rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+                    <div class="flex items-center gap-3">
+                        <span class="h-10 w-10 grid place-items-center rounded-full bg-brand-100 text-brand-700"><i
+                                class="ri-user-smile-line"></i></span>
+                        <div>
+                            <p class="font-semibold">Nabil R.</p>
+                            <div class="text-amber-400 text-sm"><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-line"></i></div>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">“Smooth DevOps & cloud setup. Our costs dropped 30%
+                        while performance went up.”</p>
+                </div>
+                <div
+                    class="min-w-[320px] rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6">
+                    <div class="flex items-center gap-3">
+                        <span class="h-10 w-10 grid place-items-center rounded-full bg-brand-100 text-brand-700"><i
+                                class="ri-user-smile-line"></i></span>
+                        <div>
+                            <p class="font-semibold">Sharmeen T.</p>
+                            <div class="text-amber-400 text-sm"><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i
+                                    class="ri-star-fill"></i></div>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">“Design team nailed our brand. Usability tests
+                        showed 2× conversion uplift.”</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16">
+        <div class="container">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6">Frequently asked questions</h2>
+            <div class="space-y-3" id="faqList">
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">How long does a typical project take?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">MVPs ship in 2–6 weeks depending on scope.
+                        Larger platforms run in 2–4 months with multiple sprints.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Do you work with existing teams?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Yes, we augment with senior engineers, QA,
+                        designers, and PMs. We adapt to your tools and rituals.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Which tech stack do you use?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Common stacks: React/Next.js, Vue/Nuxt,
+                        Laravel, Node, Flutter, PostgreSQL, Redis, Docker, K8s, AWS/GCP.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">How do you handle project communication?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">We use Slack, Zoom, and project management
+                        tools like Jira or Trello to ensure smooth communication.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Do you offer post-launch support?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Yes, we provide maintenance, updates, and
+                        ongoing support packages.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Can you work on tight deadlines?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Yes, our senior team can handle accelerated
+                        timelines without compromising quality.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Do you sign NDAs?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Absolutely, we ensure confidentiality for
+                        all projects and sign NDAs when requested.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">Do you provide UI/UX design?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Yes, our designers create user-centered
+                        UI/UX tailored for web and mobile applications.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">What is your pricing model?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">We offer fixed-price projects, hourly
+                        rates, or retainer models depending on project scope and client preference.</p>
+                </details>
+
+                <details
+                    class="group rounded-xl border border-gray-200 dark:border-gray-800 p-4 bg-white dark:bg-gray-900">
+                    <summary class="flex cursor-pointer list-none items-center justify-between">
+                        <span class="font-semibold">How do you ensure code quality?</span>
+                        <i class="ri-add-line group-open:hidden"></i><i
+                            class="ri-subtract-line hidden group-open:inline"></i>
+                    </summary>
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">Through code reviews, automated testing,
+                        CI/CD pipelines, and best development practices.</p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="py-16">
+        <div
+            class="container relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-600 to-brand-500 text-white p-8 shadow-soft">
+            <div class="max-w-2xl">
+                <h3 class="text-2xl md:text-3xl font-bold">Ready to build something great?</h3>
+                <p class="mt-2 text-white/90">Tell us about your goals. We’ll get back within 24 hours.</p>
+                <form class="mt-4 grid sm:grid-cols-2 gap-3">
+                    <input
+                        class="rounded-xl px-4 py-3 text-gray-900 bg-white/10 backdrop-blur-md border border-white/20 placeholder-gray-200 focus:ring-2 focus:ring-white/40 focus:outline-none transition"
+                        placeholder="Your name" required />
+                    <input type="email"
+                        class="rounded-xl px-4 py-3 text-gray-900 bg-white/10 backdrop-blur-md border border-white/20 placeholder-gray-200 focus:ring-2 focus:ring-white/40 focus:outline-none transition"
+                        placeholder="Email address" required />
+                    <input
+                        class="sm:col-span-2 rounded-xl px-4 py-3 text-gray-900 bg-white/10 backdrop-blur-md border border-white/20 placeholder-gray-200 focus:ring-2 focus:ring-white/40 focus:outline-none transition"
+                        placeholder="Company / Website" />
+                    <textarea
+                        class="sm:col-span-2 rounded-xl px-4 py-3 text-gray-900 bg-white/10 backdrop-blur-md border border-white/20 placeholder-gray-200 focus:ring-2 focus:ring-white/40 focus:outline-none transition"
+                        rows="4" placeholder="Project brief"></textarea>
+                    <button
+                        class="sm:col-span-2 rounded-xl bg-gray-900 px-5 py-3 text-white hover:bg-gray-800 transition">Request
+                        proposal</button>
+                </form>
+            </div>
+            <i class="ri-sparkling-2-line absolute right-6 -top-2 text-7xl opacity-20"></i>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-gray-950">
+        <div class="container py-12 grid md:grid-cols-4 gap-8 text-sm">
+            <div>
+                <a href="#" class="flex items-center gap-2 font-semibold text-lg">
+                    <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-brand-600 text-white"><i
+                            class="ri-code-box-line"></i></span>
+                    <span>DevnovaSoft</span>
+                </a>
+                <p class="mt-3 text-gray-600 dark:text-gray-300">Senior product engineers crafting reliable software for
+                    web & mobile.</p>
+                <div class="mt-4 flex gap-3">
+                    <a class="h-9 w-9 grid place-items-center rounded-full bg-white border border-gray-200 hover:bg-gray-100 dark:bg-gray-900 dark:border-gray-800"
+                        href="#"><i class="ri-facebook-line"></i></a>
+                    <a class="h-9 w-9 grid place-items-center rounded-full bg-white border border-gray-200 hover:bg-gray-100 dark:bg-gray-900 dark:border-gray-800"
+                        href="#"><i class="ri-linkedin-line"></i></a>
+                    <a class="h-9 w-9 grid place-items-center rounded-full bg-white border border-gray-200 hover:bg-gray-100 dark:bg-gray-900 dark:border-gray-800"
+                        href="#"><i class="ri-github-line"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-3">Services</h4>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-300">
+                    <li><a href="#services" class="hover:text-brand-700">Web Development</a></li>
+                    <li><a href="#services" class="hover:text-brand-700">Mobile Apps</a></li>
+                    <li><a href="#services" class="hover:text-brand-700">Cloud & DevOps</a></li>
+                    <li><a href="#services" class="hover:text-brand-700">UI/UX Design</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-3">Company</h4>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-300">
+                    <li><a href="#about" class="hover:text-brand-700">About</a></li>
+                    <li><a href="#process" class="hover:text-brand-700">Process</a></li>
+                    <li><a href="#portfolio" class="hover:text-brand-700">Case Studies</a></li>
+                    <li><a href="#pricing" class="hover:text-brand-700">Pricing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-3">Contact</h4>
+                <ul class="space-y-2 text-gray-600 dark:text-gray-300">
+                    <li><i class="ri-mail-line"></i> hello@DevnovaSoft.agency</li>
+                    <li><i class="ri-phone-line"></i> +880 1234‑567890</li>
+                    <li><i class="ri-map-pin-2-line"></i> Dhaka, Bangladesh</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-gray-100 dark:border-gray-800">
+            <div
+                class="container py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>© <span id="year"></span> DevnovaSoft. All rights reserved.</p>
+                <div class="flex items-center gap-3">
+                    <a href="#" class="hover:text-gray-700">Privacy</a>
+                    <span>•</span>
+                    <a href="#" class="hover:text-gray-700">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backTop"
+        class="fixed bottom-5 right-5 h-11 w-11 hidden rounded-full bg-brand-600 text-white grid place-items-center shadow-soft hover:bg-brand-700"><i
+            class="ri-arrow-up-line"></i></button>
+
+    <script>
+        // Year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Theme toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const root = document.documentElement;
+        function setDark(on) {
+            if (on) { root.classList.add('dark'); themeIcon.className = 'ri-sun-line text-xl'; localStorage.setItem('theme', 'dark'); }
+            else { root.classList.remove('dark'); themeIcon.className = 'ri-moon-line text-xl'; localStorage.setItem('theme', 'light'); }
+        }
+        const saved = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        setDark(saved ? saved === 'dark' : prefersDark);
+        themeToggle?.addEventListener('click', () => { setDark(!document.documentElement.classList.contains('dark')); });
+
+        // Back to top visibility
+        const backTop = document.getElementById('backTop');
+        window.addEventListener('scroll', () => {
+            backTop.classList.toggle('hidden', window.scrollY < 600);
+        });
+        backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    </script>
+</body>
+
+</html>
